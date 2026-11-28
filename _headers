@@ -1,0 +1,8 @@
+# Cloudflare Pages: Die kostenlose Adresse *.pages.dev soll nicht in Suchmaschinen
+# erscheinen (dort zeigen Canonical und Sitemap bereits auf die eigene Domain).
+# Gilt nur für die pages.dev-Adressen, nicht für eine später verbundene eigene Domain.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
