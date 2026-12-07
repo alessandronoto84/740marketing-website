@@ -1,12 +1,12 @@
 /* Chat-Assistent 740 Marketing – Theme Gold auf Beige (Werte aus src/styles/global.css) */
 .cb{--cb-font:var(--font-sans,"Figtree Variable",system-ui,sans-serif);--cb-title-font:600 1.12rem/1.2 var(--font-display,"Fraunces Variable",Georgia,serif);
   --cb-ink:#1c1d20;--cb-muted:#55565c;--cb-bg:#fbfaf7;--cb-head-bg:#f5f2eb;--cb-head-ink:#1c1d20;--cb-head-muted:#55565c;
-  --cb-line:rgba(28,29,32,.12);--cb-bot-bg:#ffffff;--cb-card-bg:#f5f2eb;--cb-user-bg:#8f6d22;--cb-user-ink:#ffffff;
-  --cb-accent:#755817;--cb-accent-line:rgba(143,109,34,.45);--cb-accent-soft:rgba(143,109,34,.1);--cb-sug-bg:#ffffff;
-  --cb-input-bg:#ffffff;--cb-input-line:rgba(28,29,32,.22);--cb-focus:#8f6d22;
-  --cb-launch-bg:#8f6d22;--cb-launch-ink:#ffffff;--cb-launch-line:#755817;
+  --cb-line:rgba(28,29,32,.12);--cb-bot-bg:#ffffff;--cb-card-bg:#f5f2eb;--cb-user-bg:#7c3aed;--cb-user-ink:#ffffff;
+  --cb-accent:#5b21b6;--cb-accent-line:rgba(124, 58, 237,.45);--cb-accent-soft:rgba(124, 58, 237,.1);--cb-sug-bg:#ffffff;
+  --cb-input-bg:#ffffff;--cb-input-line:rgba(28,29,32,.22);--cb-focus:#7c3aed;
+  --cb-launch-bg:#7c3aed;--cb-launch-ink:#ffffff;--cb-launch-line:#5b21b6;
   --cb-shadow:0 18px 44px -14px rgba(28,29,32,.35),0 2px 6px rgba(28,29,32,.08);--cb-radius:14px;--cb-z:200}
-.cb-head{border-top:3px solid #8f6d22}
+.cb-head{border-top:3px solid #7c3aed}
 /* Auf Mobil steht unten die Kontaktleiste: Knopf darüber setzen */
 @media (max-width:767px){.cb{--cb-bottom:84px}}
 /* Chat-Assistent: Aufbau. Farben und Schriften stehen oben in .cb (Theme). */
