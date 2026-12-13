@@ -67,3 +67,9 @@
 }
 @media (prefers-reduced-motion:reduce){.cb-panel{animation:none}.cb-launch{transition:none}.cb-launch:hover{transform:none}.cb-log{scroll-behavior:auto}}
 @media print{.cb{display:none!important}}
+/* Mobil: nur ein runder Symbolknopf, damit nichts verdeckt wird; im Kontaktformular ganz ausblenden */
+@media (max-width:767px){
+  .cb:not(.cb-open) .cb-launch{width:52px;min-height:52px;padding:0;justify-content:center}
+  .cb:not(.cb-open) .cb-launch-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  body:has(#cf-email) .cb:not(.cb-open){display:none}
+}
